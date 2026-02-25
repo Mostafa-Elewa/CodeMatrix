@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Examples</title>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header  -->
+    <header>
+        <div class="logo">
+    <img src="logo.png" alt="CodeMatrix Logo" class="logo-img">
+    <h1>CodeMatrix</h1>
+</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="lessons.html">Lessons</a>
+            <a href="examples.html">Examples</a>
+            <a href="quiz.html">Quiz</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="examples-intro">
+            <h2>Python Code Examples</h2>
+            <p>Explore solved examples for each concept. Click on any example to see the complete code and output.</p>
+        </section>
+
+        <!-- Examples Grid -->
+        <div class="examples-container">
+            <!-- Example 1: Input -->
+            <div class="example-card">
+                <h3>💬 Input Example</h3>
+                <p class="example-desc">Getting user information</p>
+                <pre><code># Get user details
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+
+print(f"Hello {name}!")
+print(f"You are {age} years old")</code></pre>
+                <div class="output-box">
+                    <strong>Output:</strong>
+                    <p>Enter your name: Ahmed<br>
+                    Enter your age: 20<br>
+                    Hello Ahmed!<br>
+                    You are 20 years old</p>
+                </div>
+            </div>
+
+            <!-- Example 2: Operators -->
+            <div class="example-card">
+                <h3>➕ Operators Example</h3>
+                <p class="example-desc">Calculator program</p>
+                <pre><code># Simple calculator
+num1 = 15
+num2 = 4
+
+print("Addition:", num1 + num2)
+print("Subtraction:", num1 - num2)
+print("Multiplication:", num1 * num2)
+print("Division:", num1 / num2)
+print("Remainder:", num1 % num2)
+print("Power:", num1 ** 2)</code></pre>
+                <div class="output-box">
+                    <strong>Output:</strong>
+                    <p>Addition: 19<br>
+                    Subtraction: 11<br>
+                    Multiplication: 60<br>
+                    Division: 3.75<br>
+                    Remainder: 3<br>
+                    Power: 225</p>
+                </div>
+            </div>
+
+            <!-- Example 3: Conditions -->
+            <div class="example-card">
+                <h3>🔀 Conditions Example</h3>
+                <p class="example-desc">Grade checker</p>
+                <pre><code># Check student grade
+score = 85
+
+if score >= 90:
+    grade = "A"
+    message = "Excellent!"
+elif score >= 80:
+    grade = "B"
+    message = "Very Good!"
+elif score >= 70:
+    grade = "C"
+    message = "Good!"
+else:
+    grade = "F"
+    message = "Keep trying!"
+
+print(f"Score: {score}")
+print(f"Grade: {grade}")
+print(message)</code></pre>
+                <div class="output-box">
+                    <strong>Output:</strong>
+                    <p>Score: 85<br>
+                    Grade: B<br>
+                    Very Good!</p>
+                </div>
+            </div>
+
+            <!-- Example 4: For Loop -->
+            <div class="example-card">
+                <h3>🔁 For Loop Example</h3>
+                <p class="example-desc">Multiplication table</p>
+                <pre><code># Print multiplication table
+number = 5
+
+print(f"Multiplication table for {number}:")
+for i in range(1, 11):
+    result = number * i
+    print(f"{number} x {i} = {result}")</code></pre>
+                <div class="output-box">
+                    <strong>Output:</strong>
+                    <p>Multiplication table for 5:<br>
+                    5 x 1 = 5<br>
+                    5 x 2 = 10<br>
+                    5 x 3 = 15<br>
+                    ...<br>
+                    5 x 10 = 50</p>
+                </div>
+            </div>
+
+            <!-- Example 5: While Loop -->
+            <div class="example-card">
+                <h3>🔄 While Loop Example</h3>
+                <p class="example-desc">Countdown timer</p>
+                <pre><code># Countdown from 5 to 1
+count = 5
+
+print("Countdown:")
+while count > 0:
+    print(count)
+    count = count - 1
+
+print("Blast off! 🚀")</code></pre>
+                <div class="output-box">
+                    <strong>Output:</strong>
+                    <p>Countdown:<br>
+                    5<br>
+                    4<br>
+                    3<br>
+                    2<br>
+                    1<br>
+                    Blast off! 🚀</p>
+                </div>
+            </div>
+
+            <!-- Example 6: Output Formatting -->
+            <div class="example-card">
+                <h3>📊 Output Example</h3>
+                <p class="example-desc">Format prices and data</p>
+                <pre><code># Product information
+product = "Laptop"
+price = 1299.99
+quantity = 3
+
+total = price * quantity
+
+print(f"Product: {product}")
+print(f"Price: ${price:.2f}")
+print(f"Quantity: {quantity}")
+print(f"Total: ${total:.2f}")</code></pre>
+                <div class="output-box">
+                    <strong>Output:</strong>
+                    <p>Product: Laptop<br>
+                    Price: $1299.99<br>
+                    Quantity: 3<br>
+                    Total: $3899.97</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 CodeMatrix. All rights reserved.</p>
+    </footer>
+</body>
+</html>

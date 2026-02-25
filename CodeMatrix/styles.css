@@ -1,0 +1,586 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    line-height: 1.6;
+    color: #e0e0e0;
+    background-color: #1a1a1a;
+}
+
+/* Header Styling */
+header {
+    background: linear-gradient(135deg, #0f0f0f 10%, #1a1a1a 100%);
+    color: #00ff88;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 4px 15px rgba(0, 255, 136, 0.2);
+    border-bottom: 2px solid #00ff88;
+}
+
+.logo h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #00ff88;
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-img {
+    height: 100px;
+    width: auto;
+}
+
+/* Navigation Styling */
+nav {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #00ff88;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    border: 1px solid #00ff88;
+    background-color: rgba(0, 255, 136, 0.05);
+    transition: all 0.3s;
+    font-weight: 500;
+}
+
+nav a:hover {
+    background-color: #00ff88;
+    color: #0f0f0f;
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.6);
+}
+
+/* Main Content Area */
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+/* Section Styling */
+section {
+    background-color: #242424;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+}
+
+section h2 {
+    color: #00ff88;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #00ff88;
+    padding-bottom: 0.5rem;
+    text-shadow: 0 0 5px rgba(0, 255, 136, 0.3);
+}
+
+section p {
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+    color: #b8b8b8;
+}
+
+/* Vision and Mission Section */
+.vision-mission {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    border: 2px solid #00ff88;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
+}
+
+.vision-mission h2 {
+    color: #00ffcc;
+}
+
+.vision-mission p {
+    color: #d0d0d0;
+}
+
+/* About Section */
+.about {
+    background-color: #1f1f1f;
+    border-left: 4px solid #00ff88;
+}
+
+/* Contact Section */
+.contact {
+    background-color: #242424;
+}
+
+.contact p {
+    font-size: 1.1rem;
+    margin: 0.7rem 0;
+    color: #b8b8b8;
+}
+
+.contact strong {
+    color: #00ff88;
+}
+
+/* Quick Links Cards */
+.quick-links {
+    padding: 2rem;
+    background-color: #1f1f1f;
+    border: 1px solid #333;
+}
+
+.link-cards {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #00ff88;
+    padding: 2rem;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s;
+    border: 2px solid #00ff88;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 255, 136, 0.4);
+    background: linear-gradient(135deg, #00ff88 0%, #00cc77 100%);
+    color: #0f0f0f;
+    border-color: #00ffcc;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 1rem;
+    color: inherit;
+}
+
+/* Footer Styling */
+footer {
+    background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+    color: #00ff88;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+    border-top: 2px solid #00ff88;
+    box-shadow: 0 -4px 15px rgba(0, 255, 136, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .link-cards {
+        flex-direction: column;
+    }
+    
+    main {
+        padding: 0 1rem;
+    }
+
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Button Styling (for future use in forms/quizzes) */
+button {
+    background-color: #00ff88;
+    color: #0f0f0f;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #00cc77;
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+}
+
+/* Code Display Styling */
+pre {
+    background-color: #0f0f0f;
+    color: #00ff88;
+    padding: 1rem;
+    border-radius: 5px;
+    overflow-x: auto;
+    font-family: 'Courier New', monospace;
+    border: 1px solid #00ff88;
+}
+
+code {
+    background-color: #1a1a1a;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    color: #00ff88;
+    border: 1px solid #333;
+}
+
+/* Lessons Page Styling */
+.lessons-intro {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    border: 2px solid #00ff88;
+    margin-bottom: 2rem;
+}
+
+.lesson-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.lesson-card {
+    background: linear-gradient(135deg, #1a1a1a 0%, #242424 100%);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 2px solid #00ff88;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.lesson-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 255, 136, 0.4);
+    border-color: #00ffcc;
+}
+
+.lesson-card h3 {
+    color: #00ff88;
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.lesson-card p {
+    color: #b8b8b8;
+    font-size: 1rem;
+}
+
+.lesson-content {
+    background-color: #242424;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.lesson-content h2 {
+    color: #00ffcc;
+    margin-bottom: 1.5rem;
+}
+
+.lesson-content h3 {
+    color: #00ff88;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.lesson-content h4 {
+    color: #00ff88;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.lesson-content ul {
+    margin-left: 2rem;
+    color: #b8b8b8;
+}
+
+.lesson-content li {
+    margin: 0.5rem 0;
+}
+
+.close-btn {
+    margin-bottom: 1.5rem;
+    background-color: #333;
+    color: #00ff88;
+    border: 1px solid #00ff88;
+}
+
+.close-btn:hover {
+    background-color: #00ff88;
+    color: #0f0f0f;
+}
+
+/* Examples Page Styling */
+.examples-intro {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    border: 2px solid #00ff88;
+    margin-bottom: 2rem;
+}
+
+.examples-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.example-card {
+    background-color: #242424;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s;
+}
+
+.example-card:hover {
+    border-color: #00ff88;
+    box-shadow: 0 6px 20px rgba(0, 255, 136, 0.3);
+}
+
+.example-card h3 {
+    color: #00ff88;
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.example-desc {
+    color: #888;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.example-card pre {
+    margin: 1rem 0;
+    font-size: 0.9rem;
+}
+
+.output-box {
+    background-color: #1a1a1a;
+    padding: 1rem;
+    border-radius: 5px;
+    border-left: 4px solid #00ff88;
+    margin-top: 1rem;
+}
+
+.output-box strong {
+    color: #00ffcc;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.output-box p {
+    color: #b8b8b8;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Quiz Page Styling */
+.quiz-intro {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    border: 2px solid #00ff88;
+    margin-bottom: 2rem;
+}
+
+.quiz-topics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.topic-card {
+    background: linear-gradient(135deg, #1a1a1a 0%, #242424 100%);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 2px solid #00ff88;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: center;
+}
+
+.topic-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 255, 136, 0.4);
+    border-color: #00ffcc;
+}
+
+.topic-card h3 {
+    color: #00ff88;
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.topic-card p {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Quiz Container */
+.quiz-container {
+    background-color: #242424;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.quiz-container h2 {
+    color: #00ffcc;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #1a1a1a;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #00ff88 0%, #00ffcc 100%);
+    width: 0%;
+    transition: width 0.3s;
+}
+
+.question-counter {
+    text-align: center;
+    color: #888;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+
+.question-box {
+    margin-bottom: 2rem;
+}
+
+.question-box h3 {
+    color: #00ff88;
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+#options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.option {
+    background-color: #1a1a1a;
+    padding: 1rem;
+    border-radius: 5px;
+    border: 2px solid #333;
+    cursor: pointer;
+    transition: all 0.3s;
+    color: #b8b8b8;
+}
+
+.option:hover {
+    border-color: #00ff88;
+    background-color: #242424;
+}
+
+.option.selected {
+    border-color: #00ff88;
+    background-color: #1f3f2f;
+}
+
+.option.correct {
+    border-color: #00ff88;
+    background-color: #1f3f2f;
+    color: #00ff88;
+}
+
+.option.wrong {
+    border-color: #ff4444;
+    background-color: #3f1f1f;
+    color: #ff4444;
+}
+
+/* Results Container */
+.results-container {
+    background-color: #242424;
+    padding: 3rem;
+    border-radius: 8px;
+    border: 2px solid #00ff88;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.results-container h2 {
+    color: #00ffcc;
+    margin-bottom: 2rem;
+}
+
+.score-display {
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.score-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    border: 5px solid #00ff88;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 30px rgba(0, 255, 136, 0.4);
+}
+
+.score-circle span {
+    font-size: 2.5rem;
+    color: #00ff88;
+    font-weight: bold;
+}
+
+#result-message {
+    font-size: 1.2rem;
+    color: #b8b8b8;
+    margin: 2rem 0;
+}
+
+.result-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.result-buttons button {
+    padding: 1rem 2rem;
+}
